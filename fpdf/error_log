@@ -1,0 +1,10 @@
+[18-Jan-2024 19:24:16 UTC] PHP Warning:  getimagesize(../assets/fotos/estudiantes/fotos/est_SC877_8fb90a04e68be294bb66d9350a5682ac.jpg): Failed to open stream: No such file or directory in /home/sistema1/fundeartes.sistemascsc.com/fpdf/fpdf.php on line 1237
+[18-Jan-2024 19:24:16 UTC] PHP Fatal error:  Uncaught Exception: FPDF error: Missing or incorrect image file: ../assets/fotos/estudiantes/fotos/est_SC877_8fb90a04e68be294bb66d9350a5682ac.jpg in /home/sistema1/fundeartes.sistemascsc.com/fpdf/fpdf.php:271
+Stack trace:
+#0 /home/sistema1/fundeartes.sistemascsc.com/fpdf/fpdf.php(1239): FPDF->Error()
+#1 /home/sistema1/fundeartes.sistemascsc.com/fpdf/fpdf.php(885): FPDF->_parsejpg()
+#2 /home/sistema1/fundeartes.sistemascsc.com/fpdf/FormaEstudiante.php(50): FPDF->Image()
+#3 /home/sistema1/fundeartes.sistemascsc.com/fpdf/fpdf.php(334): PDF->Header()
+#4 /home/sistema1/fundeartes.sistemascsc.com/fpdf/FormaEstudiante.php(320): FPDF->AddPage()
+#5 {main}
+  thrown in /home/sistema1/fundeartes.sistemascsc.com/fpdf/fpdf.php on line 271

@@ -1,0 +1,87 @@
+[17-Jan-2024 23:19:33 America/El_Salvador] PHP Warning:  Undefined variable $idEmpleado in /home/sistema1/fundeartes.sistemascsc.com/view/registroCuota.php on line 155
+[17-Jan-2024 23:20:12 America/El_Salvador] PHP Warning:  Undefined variable $idEmpleado in /home/sistema1/fundeartes.sistemascsc.com/view/registroCuota.php on line 155
+[18-Jan-2024 08:50:07 America/El_Salvador] PHP Warning:  Undefined variable $rowUsu in /home/sistema1/fundeartes.sistemascsc.com/view/registroUsuario.php on line 149
+[18-Jan-2024 08:50:07 America/El_Salvador] PHP Warning:  Trying to access array offset on value of type null in /home/sistema1/fundeartes.sistemascsc.com/view/registroUsuario.php on line 149
+[18-Jan-2024 08:50:07 America/El_Salvador] PHP Warning:  Undefined variable $rowUsu in /home/sistema1/fundeartes.sistemascsc.com/view/registroUsuario.php on line 311
+[18-Jan-2024 08:50:07 America/El_Salvador] PHP Warning:  Trying to access array offset on value of type null in /home/sistema1/fundeartes.sistemascsc.com/view/registroUsuario.php on line 311
+[18-Jan-2024 08:50:07 America/El_Salvador] PHP Warning:  Undefined variable $rowUsu in /home/sistema1/fundeartes.sistemascsc.com/view/registroUsuario.php on line 490
+[18-Jan-2024 08:50:07 America/El_Salvador] PHP Warning:  Trying to access array offset on value of type null in /home/sistema1/fundeartes.sistemascsc.com/view/registroUsuario.php on line 490
+[18-Jan-2024 08:50:07 America/El_Salvador] PHP Warning:  Undefined variable $rowUsu in /home/sistema1/fundeartes.sistemascsc.com/view/registroUsuario.php on line 490
+[18-Jan-2024 08:50:07 America/El_Salvador] PHP Warning:  Trying to access array offset on value of type null in /home/sistema1/fundeartes.sistemascsc.com/view/registroUsuario.php on line 490
+[18-Jan-2024 11:16:37 America/El_Salvador] PHP Warning:  Undefined variable $idEmpleado in /home/sistema1/fundeartes.sistemascsc.com/view/registroCuota.php on line 155
+[18-Jan-2024 11:16:49 America/El_Salvador] PHP Warning:  Undefined variable $idEmpleado in /home/sistema1/fundeartes.sistemascsc.com/view/registroCuota.php on line 155
+[18-Jan-2024 11:16:59 America/El_Salvador] PHP Warning:  Undefined variable $idEmpleado in /home/sistema1/fundeartes.sistemascsc.com/view/registroCuota.php on line 155
+[18-Jan-2024 11:55:36 America/El_Salvador] PHP Warning:  Undefined variable $rowUsu in /home/sistema1/fundeartes.sistemascsc.com/view/registroUsuario.php on line 149
+[18-Jan-2024 11:55:36 America/El_Salvador] PHP Warning:  Trying to access array offset on value of type null in /home/sistema1/fundeartes.sistemascsc.com/view/registroUsuario.php on line 149
+[18-Jan-2024 11:55:36 America/El_Salvador] PHP Warning:  Undefined variable $rowUsu in /home/sistema1/fundeartes.sistemascsc.com/view/registroUsuario.php on line 311
+[18-Jan-2024 11:55:36 America/El_Salvador] PHP Warning:  Trying to access array offset on value of type null in /home/sistema1/fundeartes.sistemascsc.com/view/registroUsuario.php on line 311
+[18-Jan-2024 11:55:36 America/El_Salvador] PHP Warning:  Undefined variable $rowUsu in /home/sistema1/fundeartes.sistemascsc.com/view/registroUsuario.php on line 490
+[18-Jan-2024 11:55:36 America/El_Salvador] PHP Warning:  Trying to access array offset on value of type null in /home/sistema1/fundeartes.sistemascsc.com/view/registroUsuario.php on line 490
+[18-Jan-2024 11:55:36 America/El_Salvador] PHP Warning:  Undefined variable $rowUsu in /home/sistema1/fundeartes.sistemascsc.com/view/registroUsuario.php on line 490
+[18-Jan-2024 11:55:36 America/El_Salvador] PHP Warning:  Trying to access array offset on value of type null in /home/sistema1/fundeartes.sistemascsc.com/view/registroUsuario.php on line 490
+[18-Jan-2024 12:28:23 America/El_Salvador] PHP Warning:  Undefined variable $rowUsu in /home/sistema1/fundeartes.sistemascsc.com/view/registroUsuario.php on line 149
+[18-Jan-2024 12:28:23 America/El_Salvador] PHP Warning:  Trying to access array offset on value of type null in /home/sistema1/fundeartes.sistemascsc.com/view/registroUsuario.php on line 149
+[18-Jan-2024 12:28:23 America/El_Salvador] PHP Warning:  Undefined variable $rowUsu in /home/sistema1/fundeartes.sistemascsc.com/view/registroUsuario.php on line 311
+[18-Jan-2024 12:28:23 America/El_Salvador] PHP Warning:  Trying to access array offset on value of type null in /home/sistema1/fundeartes.sistemascsc.com/view/registroUsuario.php on line 311
+[18-Jan-2024 12:28:23 America/El_Salvador] PHP Warning:  Undefined variable $rowUsu in /home/sistema1/fundeartes.sistemascsc.com/view/registroUsuario.php on line 490
+[18-Jan-2024 12:28:23 America/El_Salvador] PHP Warning:  Trying to access array offset on value of type null in /home/sistema1/fundeartes.sistemascsc.com/view/registroUsuario.php on line 490
+[18-Jan-2024 12:28:23 America/El_Salvador] PHP Warning:  Undefined variable $rowUsu in /home/sistema1/fundeartes.sistemascsc.com/view/registroUsuario.php on line 490
+[18-Jan-2024 12:28:23 America/El_Salvador] PHP Warning:  Trying to access array offset on value of type null in /home/sistema1/fundeartes.sistemascsc.com/view/registroUsuario.php on line 490
+[18-Jan-2024 12:29:16 America/El_Salvador] PHP Warning:  Undefined variable $tipo in /home/sistema1/fundeartes.sistemascsc.com/view/prestamosTabla.php on line 166
+[18-Jan-2024 12:29:16 America/El_Salvador] PHP Warning:  Undefined variable $tipo in /home/sistema1/fundeartes.sistemascsc.com/view/prestamosTabla.php on line 166
+[18-Jan-2024 12:29:16 America/El_Salvador] PHP Warning:  Undefined variable $rol in /home/sistema1/fundeartes.sistemascsc.com/view/prestamosTabla.php on line 252
+[18-Jan-2024 12:29:48 America/El_Salvador] PHP Warning:  Undefined variable $tipo in /home/sistema1/fundeartes.sistemascsc.com/view/prestamosTabla.php on line 166
+[18-Jan-2024 12:29:48 America/El_Salvador] PHP Warning:  Undefined variable $tipo in /home/sistema1/fundeartes.sistemascsc.com/view/prestamosTabla.php on line 166
+[18-Jan-2024 12:29:48 America/El_Salvador] PHP Warning:  Undefined variable $rol in /home/sistema1/fundeartes.sistemascsc.com/view/prestamosTabla.php on line 252
+[18-Jan-2024 12:29:59 America/El_Salvador] PHP Warning:  Undefined variable $tipo in /home/sistema1/fundeartes.sistemascsc.com/view/adquisicionTabla.php on line 166
+[18-Jan-2024 12:29:59 America/El_Salvador] PHP Warning:  Undefined variable $tipo in /home/sistema1/fundeartes.sistemascsc.com/view/adquisicionTabla.php on line 166
+[18-Jan-2024 12:29:59 America/El_Salvador] PHP Warning:  Undefined variable $tipo in /home/sistema1/fundeartes.sistemascsc.com/view/adquisicionTabla.php on line 166
+[18-Jan-2024 12:29:59 America/El_Salvador] PHP Warning:  Undefined variable $donante in /home/sistema1/fundeartes.sistemascsc.com/view/adquisicionTabla.php on line 205
+[18-Jan-2024 12:30:05 America/El_Salvador] PHP Warning:  Undefined variable $tipo in /home/sistema1/fundeartes.sistemascsc.com/view/prestamosTabla.php on line 166
+[18-Jan-2024 12:30:05 America/El_Salvador] PHP Warning:  Undefined variable $tipo in /home/sistema1/fundeartes.sistemascsc.com/view/prestamosTabla.php on line 166
+[18-Jan-2024 12:30:05 America/El_Salvador] PHP Warning:  Undefined variable $rol in /home/sistema1/fundeartes.sistemascsc.com/view/prestamosTabla.php on line 252
+[18-Jan-2024 12:34:09 America/El_Salvador] PHP Warning:  Undefined variable $tipo in /home/sistema1/fundeartes.sistemascsc.com/view/prestamosTabla.php on line 166
+[18-Jan-2024 12:34:09 America/El_Salvador] PHP Warning:  Undefined variable $tipo in /home/sistema1/fundeartes.sistemascsc.com/view/prestamosTabla.php on line 166
+[18-Jan-2024 12:34:09 America/El_Salvador] PHP Warning:  Undefined variable $rol in /home/sistema1/fundeartes.sistemascsc.com/view/prestamosTabla.php on line 252
+[18-Jan-2024 12:34:11 America/El_Salvador] PHP Warning:  Undefined variable $tipo in /home/sistema1/fundeartes.sistemascsc.com/view/adquisicionTabla.php on line 166
+[18-Jan-2024 12:34:11 America/El_Salvador] PHP Warning:  Undefined variable $tipo in /home/sistema1/fundeartes.sistemascsc.com/view/adquisicionTabla.php on line 166
+[18-Jan-2024 12:34:11 America/El_Salvador] PHP Warning:  Undefined variable $tipo in /home/sistema1/fundeartes.sistemascsc.com/view/adquisicionTabla.php on line 166
+[18-Jan-2024 12:34:11 America/El_Salvador] PHP Warning:  Undefined variable $donante in /home/sistema1/fundeartes.sistemascsc.com/view/adquisicionTabla.php on line 205
+[18-Jan-2024 12:34:13 America/El_Salvador] PHP Warning:  Undefined variable $tipo in /home/sistema1/fundeartes.sistemascsc.com/view/prestamosTabla.php on line 166
+[18-Jan-2024 12:34:13 America/El_Salvador] PHP Warning:  Undefined variable $tipo in /home/sistema1/fundeartes.sistemascsc.com/view/prestamosTabla.php on line 166
+[18-Jan-2024 12:34:13 America/El_Salvador] PHP Warning:  Undefined variable $rol in /home/sistema1/fundeartes.sistemascsc.com/view/prestamosTabla.php on line 252
+[18-Jan-2024 12:34:14 America/El_Salvador] PHP Warning:  Undefined variable $tipo in /home/sistema1/fundeartes.sistemascsc.com/view/prestamosTabla.php on line 166
+[18-Jan-2024 12:34:14 America/El_Salvador] PHP Warning:  Undefined variable $tipo in /home/sistema1/fundeartes.sistemascsc.com/view/prestamosTabla.php on line 166
+[18-Jan-2024 12:34:14 America/El_Salvador] PHP Warning:  Undefined variable $rol in /home/sistema1/fundeartes.sistemascsc.com/view/prestamosTabla.php on line 252
+[18-Jan-2024 13:24:37 America/El_Salvador] PHP Warning:  Undefined variable $idEmpleado in /home/sistema1/fundeartes.sistemascsc.com/view/registroCuota.php on line 155
+[18-Jan-2024 13:25:19 America/El_Salvador] PHP Warning:  Undefined variable $idEmpleado in /home/sistema1/fundeartes.sistemascsc.com/view/registroCuota.php on line 155
+[18-Jan-2024 13:25:50 America/El_Salvador] PHP Warning:  Undefined variable $idEmpleado in /home/sistema1/fundeartes.sistemascsc.com/view/registroCuota.php on line 155
+[18-Jan-2024 13:25:54 America/El_Salvador] PHP Warning:  Undefined variable $tipo in /home/sistema1/fundeartes.sistemascsc.com/view/adquisicionTabla.php on line 166
+[18-Jan-2024 13:25:54 America/El_Salvador] PHP Warning:  Undefined variable $tipo in /home/sistema1/fundeartes.sistemascsc.com/view/adquisicionTabla.php on line 166
+[18-Jan-2024 13:25:54 America/El_Salvador] PHP Warning:  Undefined variable $tipo in /home/sistema1/fundeartes.sistemascsc.com/view/adquisicionTabla.php on line 166
+[18-Jan-2024 13:25:54 America/El_Salvador] PHP Warning:  Undefined variable $donante in /home/sistema1/fundeartes.sistemascsc.com/view/adquisicionTabla.php on line 205
+[18-Jan-2024 13:26:07 America/El_Salvador] PHP Warning:  Undefined variable $idEmpleado in /home/sistema1/fundeartes.sistemascsc.com/view/registroCuota.php on line 155
+[18-Jan-2024 13:26:27 America/El_Salvador] PHP Warning:  Undefined variable $tipo in /home/sistema1/fundeartes.sistemascsc.com/view/adquisicionTabla.php on line 166
+[18-Jan-2024 13:26:27 America/El_Salvador] PHP Warning:  Undefined variable $tipo in /home/sistema1/fundeartes.sistemascsc.com/view/adquisicionTabla.php on line 166
+[18-Jan-2024 13:26:27 America/El_Salvador] PHP Warning:  Undefined variable $tipo in /home/sistema1/fundeartes.sistemascsc.com/view/adquisicionTabla.php on line 166
+[18-Jan-2024 13:26:27 America/El_Salvador] PHP Warning:  Undefined variable $donante in /home/sistema1/fundeartes.sistemascsc.com/view/adquisicionTabla.php on line 205
+[18-Jan-2024 13:28:35 America/El_Salvador] PHP Warning:  Undefined variable $tipo in /home/sistema1/fundeartes.sistemascsc.com/view/adquisicionTabla.php on line 166
+[18-Jan-2024 13:28:35 America/El_Salvador] PHP Warning:  Undefined variable $tipo in /home/sistema1/fundeartes.sistemascsc.com/view/adquisicionTabla.php on line 166
+[18-Jan-2024 13:28:35 America/El_Salvador] PHP Warning:  Undefined variable $tipo in /home/sistema1/fundeartes.sistemascsc.com/view/adquisicionTabla.php on line 166
+[18-Jan-2024 13:28:35 America/El_Salvador] PHP Warning:  Undefined variable $donante in /home/sistema1/fundeartes.sistemascsc.com/view/adquisicionTabla.php on line 205
+[18-Jan-2024 13:29:45 America/El_Salvador] PHP Warning:  Undefined variable $tipo in /home/sistema1/fundeartes.sistemascsc.com/view/adquisicionTabla.php on line 166
+[18-Jan-2024 13:29:45 America/El_Salvador] PHP Warning:  Undefined variable $tipo in /home/sistema1/fundeartes.sistemascsc.com/view/adquisicionTabla.php on line 166
+[18-Jan-2024 13:29:45 America/El_Salvador] PHP Warning:  Undefined variable $tipo in /home/sistema1/fundeartes.sistemascsc.com/view/adquisicionTabla.php on line 166
+[18-Jan-2024 13:29:45 America/El_Salvador] PHP Warning:  Undefined variable $donante in /home/sistema1/fundeartes.sistemascsc.com/view/adquisicionTabla.php on line 205
+[18-Jan-2024 13:31:26 America/El_Salvador] PHP Warning:  Undefined variable $tipo in /home/sistema1/fundeartes.sistemascsc.com/view/prestamosTabla.php on line 166
+[18-Jan-2024 13:31:26 America/El_Salvador] PHP Warning:  Undefined variable $tipo in /home/sistema1/fundeartes.sistemascsc.com/view/prestamosTabla.php on line 166
+[18-Jan-2024 13:31:26 America/El_Salvador] PHP Warning:  Undefined variable $rol in /home/sistema1/fundeartes.sistemascsc.com/view/prestamosTabla.php on line 252
+[18-Jan-2024 13:31:48 America/El_Salvador] PHP Warning:  Undefined variable $tipo in /home/sistema1/fundeartes.sistemascsc.com/view/prestamosTabla.php on line 166
+[18-Jan-2024 13:31:48 America/El_Salvador] PHP Warning:  Undefined variable $tipo in /home/sistema1/fundeartes.sistemascsc.com/view/prestamosTabla.php on line 166
+[18-Jan-2024 13:31:48 America/El_Salvador] PHP Warning:  Undefined variable $rol in /home/sistema1/fundeartes.sistemascsc.com/view/prestamosTabla.php on line 252
+[18-Jan-2024 13:33:09 America/El_Salvador] PHP Warning:  Undefined variable $tipo in /home/sistema1/fundeartes.sistemascsc.com/view/prestamosTabla.php on line 166
+[18-Jan-2024 13:33:09 America/El_Salvador] PHP Warning:  Undefined variable $tipo in /home/sistema1/fundeartes.sistemascsc.com/view/prestamosTabla.php on line 166
+[18-Jan-2024 13:33:09 America/El_Salvador] PHP Warning:  Undefined variable $rol in /home/sistema1/fundeartes.sistemascsc.com/view/prestamosTabla.php on line 252
+[18-Jan-2024 13:33:32 America/El_Salvador] PHP Warning:  Undefined variable $tipo in /home/sistema1/fundeartes.sistemascsc.com/view/prestamosTabla.php on line 166
+[18-Jan-2024 13:33:32 America/El_Salvador] PHP Warning:  Undefined variable $tipo in /home/sistema1/fundeartes.sistemascsc.com/view/prestamosTabla.php on line 166
+[18-Jan-2024 13:33:32 America/El_Salvador] PHP Warning:  Undefined variable $rol in /home/sistema1/fundeartes.sistemascsc.com/view/prestamosTabla.php on line 252
